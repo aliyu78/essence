@@ -1,0 +1,164 @@
+ * {
+      padding: 0;
+      margin: 0;
+    }
+
+body {
+       background-color: #f0f4f8;
+       font-family:cursive;
+    }
+    
+  .img{
+      display: block;
+      margin: 10px auto 40px auto;
+      width: 90%;
+      height: auto;
+      border-radius: 2px solid #007BFF;
+      
+    }
+
+      a{
+      color:black;
+      font-size: 20px;
+      text-align: center;
+      width: 90%;
+      
+      }
+      
+      
+  footer {
+  background-color: #111;
+  color: #fff;
+  padding: 30px 20px;
+  font-family: sans-serif;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.contact p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.icon a {
+  text-decoration-line: none;
+  margin-left: 12px;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.icon a:hover {
+  color: #facc15; 
+}
+
+.footer-bottom {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 13px;
+  color: #ccc;
+}
+
+ .fa-brands.fa-youtube.fa-2x:hover{
+  background-color: rgb(83, 83, 83);
+
+ }
+
+
+.fa-brands.fa-instagram.fa-5x{ 
+   background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+   -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.fa-brands.fa-facebook.fa-5x{
+  color:#1877F2
+}
+ .fa-brands.fa-x-twitter:hover{
+    
+  
+ }
+ nav {
+  background-color: white;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  width: 98%;
+  z-index: 100;
+
+
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+
+}
+
+.school-name {
+  font-size: 18px;
+  color: #004aad;
+  font-weight: bold;
+}
+
+.nav-right {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+.nav-right li a {
+  
+  padding: 10px 14px;
+  background-color: #e0f7ff;
+  border-radius: 50%;
+  text-decoration: none;
+  color: black;
+  font-size: 13px;
+
+}
+
+.nav-right li a:hover {
+  background-color: #c0e8f1;
+}
+.container{
+   position: relative;
+  text-align: center;
+}
+.centered{
+   position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color:#111;
+  font-size: 25px;
+}
+.continerimage{
+   width: 100%;
+  height: auto;
+}
+.main-image {
+  width: 100%; 
+  max-height: 700px;
+  object-fit:cover;
+}
+
+
